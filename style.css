@@ -1,4 +1,4 @@
-/* ===== ОБЩИЕ СТИЛИ ===== */
+/* ===== ОБЩЕЕ ===== */
 * {
   margin: 0;
   padding: 0;
@@ -11,6 +11,7 @@ html {
 
 body {
   font-family: "Montserrat", sans-serif;
+  font-weight: 600;
   color: #2b1810;
   overflow-x: hidden;
 }
@@ -32,7 +33,6 @@ img {
 
 h2 {
   font-size: 40px;
-  font-weight: 700;
   line-height: 57px;
 }
 
@@ -51,14 +51,10 @@ h2 {
   height: 49px;
   background: #2b1810;
   color: #fff;
-  border: none;
+  border: 0;
   border-radius: 8px;
   font: 600 16px "Montserrat", sans-serif;
   cursor: pointer;
-}
-
-.btn:hover {
-  background: #4a2e22;
 }
 
 .btn-big {
@@ -104,8 +100,6 @@ h2 {
 .menu {
   display: flex;
   gap: 66px;
-  font-size: 16px;
-  font-weight: 600;
 }
 
 .header-right {
@@ -115,16 +109,17 @@ h2 {
   gap: 36px;
 }
 
-.header-right .btn {
-  margin-left: 8px;
+.burger,
+.menu-signup {
+  display: none;
 }
 
 .hero-text {
-  margin-top: 118px;
   max-width: 480px;
+  margin-top: 118px;
 }
 
-.hero-text h1 {
+h1 {
   font-size: 72px;
   font-weight: 800;
   line-height: 86px;
@@ -134,7 +129,6 @@ h2 {
   max-width: 390px;
   margin: 31px 0 72px;
   font-size: 18px;
-  font-weight: 600;
   line-height: 29px;
 }
 
@@ -157,16 +151,13 @@ h2 {
   width: 1069px;
   margin: 0 auto;
   padding: 52px 33px 52px 30px;
-  background: #dec7b9;
-  border-radius: 16px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
 }
 
 .search select {
   flex: 1;
   height: 57px;
   padding: 0 18px;
-  border: none;
+  border: 0;
   border-radius: 8px;
   background: #fff no-repeat right 18px center / 18px;
   color: #2b1810;
@@ -175,9 +166,17 @@ h2 {
   cursor: pointer;
 }
 
-.select-location { background-image: url(images/icon-location.png); }
-.select-type     { background-image: url(images/icon-home.png); }
-.select-price    { background-image: url(images/icon-price.png); }
+.select-location {
+  background-image: url(images/icon-location.png);
+}
+
+.select-type {
+  background-image: url(images/icon-home.png);
+}
+
+.select-price {
+  background-image: url(images/icon-price.png);
+}
 
 .search .btn {
   margin-left: 23px;
@@ -204,8 +203,6 @@ h2 {
 
 .about p {
   max-width: 510px;
-  font-size: 16px;
-  font-weight: 600;
   line-height: 29px;
 }
 
@@ -213,8 +210,6 @@ h2 {
   display: flex;
   gap: 60px;
   margin-top: 40px;
-  font-size: 16px;
-  font-weight: 600;
 }
 
 .stats b {
@@ -232,8 +227,6 @@ h2 {
 .why-sub {
   max-width: 620px;
   margin: 13px auto 67px;
-  font-size: 16px;
-  font-weight: 600;
   line-height: 29px;
 }
 
@@ -258,11 +251,6 @@ h2 {
   margin-bottom: 24px;
   background: #fdf5f0;
   border-radius: 14px;
-}
-
-.why-card h3 {
-  font-size: 16px;
-  font-weight: 700;
 }
 
 .why-card p {
@@ -304,7 +292,6 @@ h2 {
   height: 24px;
   margin-bottom: 25px;
   font-size: 17px;
-  font-weight: 700;
 }
 
 .res-body img {
@@ -331,11 +318,7 @@ h2 {
   display: flex;
   align-items: center;
   justify-content: space-between;
-}
-
-.res-bottom b {
   font-size: 22px;
-  font-weight: 700;
 }
 
 /* ===== СЕКЦИЯ 6: ОТЗЫВЫ ===== */
@@ -378,28 +361,25 @@ h2 {
   font-weight: 500;
 }
 
-.review-head > div {
+.review-head div {
   flex: 1;
 }
 
 .review-head b {
   display: block;
   font-size: 16px;
-  font-weight: 700;
 }
 
 .avatar {
   width: 58px;
   height: 58px;
   border-radius: 50%;
-  object-fit: cover;
 }
 
 .rating {
   padding: 3px 8px;
   background: #fdf5f0;
   border-radius: 6px;
-  font-size: 13px;
   font-weight: 700;
 }
 
@@ -419,16 +399,12 @@ h2 {
 .arrow {
   width: 58px;
   height: 58px;
-  border: none;
+  border: 0;
   border-radius: 50%;
   background: #2b1810;
   color: #fff;
   font-size: 30px;
   cursor: pointer;
-}
-
-.arrow:hover {
-  background: #4a2e22;
 }
 
 /* ===== СЕКЦИЯ 7: ВОПРОСЫ И ФОРМА ===== */
@@ -443,7 +419,6 @@ h2 {
   gap: 66px;
   margin: 31px 0 66px;
   font-size: 15px;
-  font-weight: 600;
 }
 
 .question-links a {
@@ -481,14 +456,10 @@ h2 {
   border-radius: 8px;
 }
 
-.email-box img {
-  width: 20px;
-}
-
 .email-box input {
   flex: 1;
-  border: none;
-  outline: none;
+  border: 0;
+  outline: 0;
   background: none;
   color: #2b1810;
   font: 500 15px "Montserrat", sans-serif;
@@ -517,15 +488,12 @@ h2 {
 .footer-text {
   max-width: 215px;
   margin-top: 14px;
-  font-size: 16px;
-  font-weight: 600;
   line-height: 23px;
 }
 
 .footer-col h4 {
   margin-bottom: 26px;
   font-size: 17px;
-  font-weight: 700;
 }
 
 .footer-col a {
@@ -534,20 +502,9 @@ h2 {
   gap: 14px;
   margin-bottom: 29px;
   font-size: 15px;
-  font-weight: 600;
 }
 
-.footer-col a:hover {
-  text-decoration: underline;
-}
-
-.footer-col img {
-  width: 24px;
-  height: 24px;
-}
-
-/* ===== ШИРОКИЕ ЭКРАНЫ ===== */
-/* В макете сетка домов чуть шире контейнера — повторяем это */
+/* В макете сетка домов чуть шире контейнера */
 @media (min-width: 1400px) {
   .res-cards {
     margin-right: -35px;
@@ -556,35 +513,54 @@ h2 {
 
 /* ===== ПЛАНШЕТ ===== */
 @media (max-width: 1100px) {
+  h2 {
+    font-size: 32px;
+    line-height: 44px;
+  }
+
+  .menu {
+    gap: 30px;
+  }
+
+  .header-right {
+    gap: 20px;
+  }
+
   .hero {
     height: auto;
-    padding-bottom: 60px;
+    padding-bottom: 40px;
   }
 
   .hero-text {
+    max-width: none;
     margin-top: 40px;
+  }
+
+  h1 {
+    font-size: 56px;
+    line-height: 66px;
   }
 
   .hero-img {
     position: static;
     width: 100%;
-    margin-top: 30px;
+    max-width: 700px;
+    margin: -60px auto;
   }
 
   .search {
     position: static;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     width: auto;
     margin: 0 20px;
     padding: 30px;
   }
 
-  .search select {
-    min-width: 200px;
-  }
-
   .search .btn {
-    margin-left: 0;
+    grid-column: 1 / -1;
+    width: 100%;
+    margin: 0;
   }
 
   .about {
@@ -598,35 +574,53 @@ h2 {
     height: auto;
   }
 
-  .why-cards {
-    grid-template-columns: repeat(2, 1fr);
+  .stats {
+    gap: 40px;
   }
 
-  .res-cards,
-  .review-cards {
+  .why, .residences, .reviews {
+    margin-top: 80px;
+  }
+
+  .why-cards, .res-cards, .review-cards {
     grid-template-columns: repeat(2, 1fr);
     gap: 24px;
   }
 
+  .res-card:last-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 12px);
+  }
+
+  .review-card:nth-child(3) {
+    display: none;
+  }
+
+  .questions {
+    margin: 80px auto;
+  }
+
+  .footer {
+    min-height: 0;
+    padding: 60px 0;
+  }
+
   .footer-box {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 40px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
   }
 }
 
 /* ===== ТЕЛЕФОН ===== */
 @media (max-width: 700px) {
-  .menu {
-    display: none;
-  }
-
-  .header {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .hero-text h1 {
-    font-size: 44px;
-    line-height: 54px;
+  h1 {
+    font-size: 40px;
+    line-height: 50px;
   }
 
   h2 {
@@ -634,14 +628,74 @@ h2 {
     line-height: 38px;
   }
 
-  .why-cards,
-  .res-cards,
-  .review-cards {
+  .hero-text p {
+    margin-bottom: 40px;
+    font-size: 16px;
+  }
+
+  .hero-img {
+    margin: -30px auto;
+  }
+
+  /* Бургер-меню */
+  .header {
+    grid-template-columns: 1fr auto;
+  }
+
+  .header-right {
+    display: none;
+  }
+
+  .burger {
+    display: block;
+    border: 0;
+    background: none;
+    color: #2b1810;
+    font-size: 32px;
+    cursor: pointer;
+  }
+
+  .menu {
+    display: none;
+    position: absolute;
+    top: 100px;
+    left: 20px;
+    right: 20px;
+    z-index: 5;
+    flex-direction: column;
+    gap: 0;
+    background: #dec7b9;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  }
+
+  .menu.open {
+    display: flex;
+  }
+
+  .menu a {
+    padding: 16px 24px;
+  }
+
+  .menu-signup {
+    display: block;
+  }
+
+  .search, .why-cards, .res-cards, .review-cards {
     grid-template-columns: 1fr;
   }
 
-  .question-links,
-  .email-form {
+  .res-card:last-child {
+    grid-column: auto;
+    justify-self: stretch;
+    width: auto;
+  }
+
+  .review-card:nth-child(2) {
+    display: none;
+  }
+
+  .question-links, .email-form {
     flex-direction: column;
     align-items: center;
     gap: 16px;
@@ -649,5 +703,9 @@ h2 {
 
   .email-box {
     width: 100%;
+  }
+
+  .footer-box {
+    grid-template-columns: 1fr 1fr;
   }
 }
